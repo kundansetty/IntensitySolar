@@ -1,0 +1,13 @@
+# Folders of Data
+Data/
+Station_data/
+final_weather_power_data.csv
+
+# Environmental files
+solar/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/

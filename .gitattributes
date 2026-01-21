@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Set default behavior to automatically normalize line endings for Jupyter Notebook files
+*.ipynb -text
