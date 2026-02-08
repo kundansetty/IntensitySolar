@@ -11,3 +11,6 @@ solar/
 
 # Python cache files
 __pycache__/
+
+# dot files
+iris_tree.dot
